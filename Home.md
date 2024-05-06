@@ -7,6 +7,4 @@
 Продукт должен успешно заменять знаки препинания на смайлики, что очень облегчит работу редакторам по целевой задаче.  
 
 # Интерфейс
-![](https://github.com/GrabXdor/gdik/blob/main/github/gui1.jpg?raw=true)
-
-![](https://github.com/GrabXdor/gdik/blob/main/github/gui2.png?raw=true)
+![](https://github.com/GrabXdor/gdik/blob/main/github/gui.png?raw=true)
